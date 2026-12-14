@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Court Edge Picks</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">COURT EDGE <span>PICKS</span></div>
+    <div class="status"><span></span> SYSTEM ONLINE</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">BASKETBALL ANALYTICS PLATFORM</p>
+      <h1>Today's <span>Edge.</span></h1>
+      <p>Research-driven basketball picks, matchup analysis and daily insights.</p>
+      <div class="date" id="today"></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card">
+        <p>QUALIFIED PICKS</p>
+        <h2 id="pick-count">0</h2>
+        <small>Today's verified selections</small>
+      </article>
+      <article class="stat-card">
+        <p>SUPPORTED LEAGUES</p>
+        <h2>--</h2>
+        <small>Coverage being configured</small>
+      </article>
+      <article class="stat-card">
+        <p>LAST UPDATED</p>
+        <h2 id="updated">--</h2>
+        <small>Data refresh status</small>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DAILY SELECTIONS</p>
+          <h2>Today's Picks</h2>
+        </div>
+        <span class="tag">ALL QUALIFIED PICKS</span>
+      </div>
+      <div id="picks" class="empty-state">
+        <div class="loader"></div>
+        <h3>Preparing your picks</h3>
+        <p>Connecting basketball data sources. No unverified picks will be displayed.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">RESEARCH NETWORK</p>
+      <h2>Data & Research Sources</h2>
+      <div class="sources">
+        <span>Big Balls Data</span>
+        <span>DunkAPI</span>
+        <span>Statyx</span>
+        <span>StatMuse</span>
+        <span>RotoWire</span>
+        <span>Shurzy</span>
+      </div>
+      <p class="note">External research sites are references only unless an authorized data integration is available.</p>
+    </section>
+  </main>
+
+  <footer>COURT EDGE PICKS © 2026 · BET RESPONSIBLY</footer>
+  <script src="app.js"></script>
+</body>
+</html>
